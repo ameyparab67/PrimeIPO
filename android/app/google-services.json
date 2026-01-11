@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "245463155482",
+    "project_id": "primeipo",
+    "storage_bucket": "primeipo.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:245463155482:android:40d4750b6a46946b1922a3",
+        "android_client_info": {
+          "package_name": "com.nexus.primeipo.primeipo"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDU1QUWj8QeMTiEzzwOoq27_Q0FG8LEpF8"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
